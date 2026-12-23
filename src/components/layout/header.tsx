@@ -4,6 +4,7 @@ import { ThemeToggle } from "@/components/layout/theme-toggle";
 
 const nav = [
   { href: "/#about", label: "About" },
+  { href: "/#resume", label: "Resume" },
   { href: "/work", label: "Work", forward: true },
   { href: "/#contact", label: "Contact" },
 ];
@@ -23,7 +24,7 @@ export function Header() {
         </Link>
         <nav
           aria-label="Primary"
-          className="pointer-events-auto flex items-center gap-5 text-sm text-muted-foreground sm:gap-7"
+          className="pointer-events-auto flex items-center gap-3.5 text-[0.8125rem] text-muted-foreground sm:gap-7 sm:text-sm"
         >
           {nav.map((item) =>
             item.forward ? (

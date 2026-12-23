@@ -589,6 +589,128 @@ export const projects: Project[] = [
       ],
     },
   },
+  {
+    slug: "carrot-companion",
+    name: "Carrot Companion",
+    category: "product",
+    description:
+      "A pocket-sized interactive companion built with an ESP32 touchscreen, custom firmware, and a 3D-printed enclosure.",
+    line: "A handheld ESP32 companion with custom firmware and a 3D-printed enclosure.",
+    blurb:
+      "Embedded firmware, a touchscreen interface, and a two-piece enclosure designed around the board.",
+    preview: {
+      kind: "image",
+      src: "/projects/carrot-companion.jpg",
+      fit: "contain",
+    },
+    figure: {
+      src: "/projects/carrot-companion.jpg",
+      alt: "Conceptual CAD visualization of the Carrot Companion front enclosure, back enclosure, and ESP32 touchscreen board.",
+      caption: "Conceptual hardware visualization, not a photo of the finished device.",
+      width: 1024,
+      height: 768,
+    },
+    story:
+      "Carrot Companion is a handheld device that combines an ESP32 touchscreen, custom C++ firmware, a pixel-art interface, and a carrot-inspired enclosure. I designed the hardware fit, wrote the firmware, and adapted the same interaction into a browser companion. It started as a personal gift.",
+    tech: [
+      "Embedded Systems",
+      "ESP32",
+      "C++",
+      "PlatformIO",
+      "3D Printing",
+      "CAD",
+      "HTML/JavaScript",
+    ],
+    highlights: [
+      "ESP32 touchscreen firmware",
+      "Custom two-piece enclosure",
+      "Pixel-art interface",
+      "Browser companion",
+    ],
+    caseStudy: {
+      sections: [
+        {
+          id: "overview",
+          title: "Overview",
+          body: "Carrot Companion is a pocket-sized interactive companion. An ESP32 drives a 2.8-inch touchscreen inside a custom two-piece 3D-printed enclosure. The firmware shows a pixel-art interface, and a separate HTML/JavaScript app carries the same interaction into a browser.",
+          paragraphs: [
+            "It started as a personal gift: a physical object that could offer a short message for a chosen emotion. The work here is the engineering that made that device — hardware, enclosure, firmware, and a browser companion.",
+          ],
+          placeholder: "Add the overview.",
+        },
+        {
+          id: "hardware",
+          title: "Hardware",
+          body: "The device is built around an ESP32-32E and a 2.8-inch resistive touchscreen. Power is USB-C. The enclosure has a rectangular display opening and a cutout for the USB-C port.",
+          meta: [
+            { label: "Controller", value: "ESP32-32E" },
+            { label: "Display", value: "2.8-inch LCD, 240×320, resistive touch" },
+            { label: "Power", value: "USB-C" },
+            { label: "Enclosure", value: "Custom two-piece 3D print" },
+          ],
+          placeholder: "Add the hardware.",
+        },
+        {
+          id: "enclosure",
+          title: "Enclosure Design",
+          body: "The enclosure is a custom two-piece print designed around the existing touchscreen assembly. The front holds the display opening. The back closes the board. A USB-C cutout keeps the port reachable.",
+          paragraphs: [
+            "The showcase image is a conceptual CAD and hardware visualization. It is not a photograph of the finished device.",
+            "Fit was checked on physical prints. Tolerances were adjusted after those tests so the board and enclosure could assemble.",
+          ],
+          placeholder: "Add the enclosure design.",
+        },
+        {
+          id: "firmware",
+          title: "Firmware",
+          body: "The firmware is C++, built with PlatformIO. TFT_eSPI drives the display, and the XPT2046 library reads the resistive touchscreen.",
+          bullets: [
+            "Custom pixel-art interface with six emotion categories",
+            "Animated startup sequence",
+            "Interactive message screens",
+            "Virtual garden with persistent progress",
+            "Mailbox for notes",
+          ],
+          placeholder: "Add the firmware.",
+        },
+        {
+          id: "challenges",
+          title: "Engineering Challenges",
+          body: "Most of the work was in making the board, the screen, the firmware, and the printed parts agree with each other.",
+          bullets: [
+            "Configuring the ESP32 display and touchscreen drivers",
+            "Resolving firmware library compatibility issues",
+            "Correcting RGB565 display color-order problems",
+            "Designing a printable enclosure around an existing touchscreen assembly",
+            "Iterating on enclosure tolerances after physical fit testing",
+            "Designing a readable interface for a 240×320 screen",
+            "Adapting the embedded experience into a browser application",
+          ],
+          placeholder: "Add the engineering challenges.",
+        },
+        {
+          id: "web-companion",
+          title: "Web Companion",
+          body: "A companion HTML/JavaScript application adapts the embedded experience for a browser. It is a separate interface from the firmware, built so the interaction can be used without the handheld device.",
+          placeholder: "Add the web companion.",
+        },
+        {
+          id: "lessons",
+          title: "Lessons Learned",
+          body: "The useful constraints showed up when the parts were brought together, not in the first sketch of the interface.",
+          bullets: [
+            "Display and touch drivers have to match the specific panel and controller.",
+            "Firmware library setup can fail on compatibility even when the feature itself is simple.",
+            "RGB565 color order has to be checked on the actual display.",
+            "An enclosure drawn around an existing board still needs physical fit tests, and the tolerances change after those prints.",
+            "A 240×320 screen forces the interface to stay small and readable.",
+            "Moving the interaction to a browser keeps the same product idea, with a different input and layout.",
+          ],
+          placeholder: "Add the lessons.",
+        },
+      ],
+    },
+  },
 ];
 
 export function getProject(slug: string) {

@@ -19,6 +19,7 @@ export const site = {
   linkedinUrl: "https://www.linkedin.com/in/samiel-remulla-213066279" as OptionalUrl,
   /** Production URL for sitemap, robots, and Open Graph. */
   url: "https://samielrem.com" as OptionalUrl,
+  resumeUrl: "/resume.pdf",
   interests: [
     "Software",
     "AI",
@@ -30,6 +31,7 @@ export const site = {
     {
       role: "Software and Automation Engineer",
       org: "Pharm to Food",
+      href: "https://www.pharmtofood.com",
     },
     {
       role: "Founder",

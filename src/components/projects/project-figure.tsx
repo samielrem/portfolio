@@ -10,8 +10,8 @@ export function ProjectFigure({ project }: { project: Project }) {
         <Image
           src={figure.src}
           alt={figure.alt}
-          width={760}
-          height={1088}
+          width={figure.width ?? 760}
+          height={figure.height ?? 1088}
           sizes="(min-width: 1024px) 38vw, 80vw"
           className="mx-auto h-auto w-full max-h-[22rem] object-contain object-top lg:max-h-[calc(100svh-9.5rem)]"
           priority

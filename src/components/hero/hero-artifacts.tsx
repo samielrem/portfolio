@@ -65,6 +65,15 @@ export function HeroArtifacts() {
       >
         <PawsGraphic className="h-auto w-full" />
       </ArtifactLink>
+
+      <ArtifactLink
+        href="/projects/carrot-companion"
+        name="Carrot Companion"
+        className="bottom-[18%] left-[42%] w-[6.75rem]"
+        tilt="rotate-[1.5deg]"
+      >
+        <CarrotArtifact />
+      </ArtifactLink>
     </div>
   );
 }
@@ -173,6 +182,48 @@ export function HoopArtifact() {
       <text x="96" y="58" className="fill-current font-heading" fontSize="9">
         .57
       </text>
+    </svg>
+  );
+}
+
+export function CarrotArtifact() {
+  return (
+    <svg viewBox="0 0 120 92" className="h-auto w-full" fill="none" aria-hidden>
+      <path
+        d="M54 22c1-8 6-13 11-10"
+        stroke="currentColor"
+        strokeWidth="0.75"
+        strokeLinecap="round"
+      />
+      <path
+        d="M60 20c4-7 11-8 13-3"
+        stroke="currentColor"
+        strokeWidth="0.75"
+        strokeLinecap="round"
+      />
+      <path
+        d="M58 22c-1-7 3-12 8-11"
+        stroke="currentColor"
+        strokeWidth="0.7"
+        strokeLinecap="round"
+      />
+      <path
+        d="M34 30h52c4 0 7 3 7 7v34c0 4-3 7-7 7H34c-4 0-7-3-7-7V37c0-4 3-7 7-7Z"
+        stroke="currentColor"
+        strokeWidth="0.9"
+      />
+      <path
+        d="M44 40h32v22H44z"
+        stroke="currentColor"
+        strokeWidth="0.75"
+      />
+      <path
+        d="M50 48h14M50 54h9"
+        stroke="currentColor"
+        strokeWidth="0.6"
+        strokeLinecap="round"
+      />
+      <circle cx="78" cy="70" r="1.2" fill="currentColor" />
     </svg>
   );
 }

@@ -96,6 +96,8 @@ export type Project = {
     src?: string;
     alt: string;
     caption?: string;
+    width?: number;
+    height?: number;
   };
   /** Omit to hide GitHub. `null` shows a disabled GitHub control. */
   githubUrl?: OptionalUrl;

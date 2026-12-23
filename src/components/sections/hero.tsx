@@ -23,35 +23,40 @@ export function Hero() {
           >
             Currently
           </p>
-          {site.currently.map((item, index) => (
-            <div
-              key={item.org}
-              className="animate-enter"
-              style={{ animationDelay: `${200 + index * 70}ms` }}
-            >
-              <p
-                className={`max-w-md text-[0.95rem] leading-relaxed text-foreground sm:text-base ${
-                  index === 0 ? "mt-2" : "mt-4"
-                }`}
+          {site.currently.map((item, index) => {
+            const org = item.org;
+            const href = "href" in item ? item.href : undefined;
+
+            return (
+              <div
+                key={org}
+                className="animate-enter"
+                style={{ animationDelay: `${200 + index * 70}ms` }}
               >
-                {item.role}
-              </p>
-              <p className="mt-1 text-sm text-muted-foreground">
-                {"href" in item && item.href ? (
-                  <a
-                    href={item.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="transition-opacity hover:opacity-60"
-                  >
-                    {item.org}
-                  </a>
-                ) : (
-                  item.org
-                )}
-              </p>
-            </div>
-          ))}
+                <p
+                  className={`max-w-md text-[0.95rem] leading-relaxed text-foreground sm:text-base ${
+                    index === 0 ? "mt-2" : "mt-4"
+                  }`}
+                >
+                  {item.role}
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {href ? (
+                    <a
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="transition-opacity hover:opacity-60"
+                    >
+                      {org}
+                    </a>
+                  ) : (
+                    org
+                  )}
+                </p>
+              </div>
+            );
+          })}
 
           <p
             className="animate-enter mt-6 max-w-md font-heading text-xl leading-snug tracking-tight text-foreground italic sm:mt-7 sm:text-2xl"
